@@ -11,8 +11,8 @@ with a concrete, museum-label twist instead of a snooze-button cliche.
 import os
 
 ENTRY_LINE = (
-    'Morning, 5 a.m. sharp. After watching you scroll until 1:47, '
-    'I moved your gym bag to the museum wing labeled '
+    '5 a.m. sharp. You watched a stranger label spice jars until 1:47, '
+    'so your gym bag now lives in the museum wing: '
     '"ambitions, briefly held".'
 )
 
