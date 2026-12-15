@@ -12,8 +12,8 @@ import os
 
 ENTRY_LINE = (
     '5 a.m. sharp. You watched a stranger label spice jars until 1:47, '
-    'so your gym bag now lives in the museum wing: '
-    '"ambitions, briefly held".'
+    'so your gym bag sits in a museum: '
+    '"ambitions, briefly held (2026-2026)".'
 )
 
 CHARACTER_LIMIT = 140
